@@ -18,6 +18,10 @@ To edit this repository in MakeCode.
 * click on **Import** then click on **Import URL**
 * paste **https://github.com/floppskii/rotc-11-obstacle-avoiding-robot** and click import
 
+
+## Information
+I created this GitHub repo to save code that was used for the AFJROTC Robotics Little Basic Robot. This was project 11.
+This code was publically available from the Robotics vendor as a given piece of code to use with the robot. 
 #### Metadata (used for search, rendering)
 
 * for PXT/microbit
